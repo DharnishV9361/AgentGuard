@@ -1,0 +1,16 @@
+# Environments & secrets
+.env
+backend/.env
+frontend/.env
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+chroma_data/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/

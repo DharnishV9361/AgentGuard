@@ -1,0 +1,9 @@
+[project]
+name = "agentguard-backend"
+version = "0.1.0"
+description = "AgentGuard - Deterministic AI Agent Security and Personal Data Privacy Framework"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
